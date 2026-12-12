@@ -1,0 +1,25 @@
+# Git & docs
+.git
+.gitignore
+README.md
+
+# Python
+.venv
+__pycache__/
+*.py[oc]
+.pytest_cache/
+*.egg-info
+
+# Secrets / local data
+.env
+.env.*
+*.db
+logs/
+
+# Frontend
+node_modules/
+dist/
+
+# IDE / AI tools
+.vscode/
+.claude/
