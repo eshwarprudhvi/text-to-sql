@@ -1,16 +1,4 @@
-"""Global exception handling: every error leaves the API in the same shape.
 
-    {"detail": "<message or list of problems>", "request_id": "3f9a1c2e"}
-
-- `detail` is safe to show to a user: no stack traces, SQL, hostnames or
-  passwords. The real error goes to the log, with the same request id, so a
-  user can quote the id and you can find the traceback.
-- 4xx errors (the caller's fault) keep their meaning: 404, 405, 422 ...
-- Database connection problems become 503 (try again later).
-- Anything else becomes 500. That last catch-all lives in the middleware in
-  app/main.py, not here, so the response still passes through the CORS
-  middleware and the browser can read it (see request_timing_middleware).
-"""
 
 import logging
 
