@@ -486,8 +486,8 @@ The retry loop fixes SQL that *fails*, not SQL that is *wrong*.
 ### Backend
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/eshwarprudhvi/text-to-sql.git
+cd text-to-sql
 
 uv sync                      # creates .venv and installs dependencies
 cp .env.example .env         # then edit .env (see "Environment Variables")
